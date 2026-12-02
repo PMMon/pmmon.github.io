@@ -8,6 +8,7 @@ author_profile: true
 ## Reviewing
 
 ### 2026
+- [EACL-SRW 2027](https://2027.eacl.org/calls/srw)
 - [ICLR 2027](https://iclr.cc/Conferences/2027/index.html)
 - [BlackboxNLP Workshop 2026](https://blackboxnlp.github.io/2026/)
 - [ACL ARR 2026 May](https://2026.emnlp.org/)
